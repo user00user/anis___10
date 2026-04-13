@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع صديقي المحترف</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* تصميم الخلفية والألوان */
+        body {
+            background-color: #0f172a; /* لون ليلي عصري */
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px); /* تأثير الزجاج الضبابي */
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            width: 350px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* تصميم الصورة الشخصية */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #3b82f6;
+            padding: 5px;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        h1 { margin: 10px 0; font-size: 1.5rem; color: #f8fafc; }
+        p { color: #94a3b8; margin-bottom: 25px; }
+
+        /* تصميم الأزرار */
+        .links { display: flex; flex-direction: column; gap: 15px; }
+
+        .link-card {
+            background: #1e293b;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .link-card:hover {
+            background: #3b82f6;
+            transform: translateY(-3px);
+            border-color: #60a5fa;
+        }
+
+        .instagram:hover { background: linear-gradient(45deg, #f09433, #bc1888); }
+        .facebook:hover { background: #1877f2; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="صورة صديقي" class="profile-img">
+        
+        <h1>اسم صديقك هنا</h1>
+        <p>مصمم / مبرمج / طالب شغوف ✨</p>
+
+        <div class="links">
+            <a href="رابط_انستغرام" class="link-card instagram" target="_blank">
+                <i class="fab fa-instagram"></i> انستغرام
+            </a>
+            <a href="رابط_فيسبوك" class="link-card facebook" target="_blank">
+                <i class="fab fa-facebook"></i> فيسبوك
+            </a>
+            <a href="https://wa.me/رقم_الهاتف" class="link-card" style="background-color: #25d366;">
+                <i class="fab fa-whatsapp"></i> واتساب
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
